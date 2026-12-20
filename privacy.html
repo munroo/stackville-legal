@@ -91,7 +91,12 @@
     <h2>Links</h2>
     <p>The Settings and account screens link to the music author's page, to Pixabay, to this policy and to the Terms of Use. Opening a link leaves the app and hands the request to your browser, where that website's own privacy policy applies. We receive no information about whether you follow a link.</p>
     <h2>Permissions</h2>
-    <p>The Android app requests only <code>INTERNET</code>, used for signing in, leaderboards, friends, visits and the cloud save. Stackville does not use your advertising ID, location, contacts, camera or microphone.</p>
+    <p>The Android app requests:</p>
+    <ul>
+      <li><code>INTERNET</code>, for signing in, leaderboards, friends, visits and the cloud save;</li>
+      <li>notifications (<code>POST_NOTIFICATIONS</code>, plus <code>RECEIVE_BOOT_COMPLETED</code> and <code>WAKE_LOCK</code> to keep the schedule after a restart), for the daily reminder. It is scheduled on your device and nothing is sent to us. Android asks before showing any, and you can turn it off under <strong>Settings → Daily reminder</strong> in the game or in Android's settings.</li>
+    </ul>
+    <p>Stackville does not use your advertising ID, location, contacts, camera or microphone.</p>
     <h2>Children</h2>
     <p>Stackville is intended for players aged 13 and over, and signing in requires a Google account. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has signed in, write to <a href="mailto:devbyted@protonmail.com">devbyted@protonmail.com</a> and we will delete the account.</p>
     <h2>AI use</h2>
