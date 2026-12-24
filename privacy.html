@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stackville — Privacy Policy</title>
-<meta name="description" content="Stackville privacy policy: play without an account, or sign in with Google for leaderboards, friends and a cloud save. No ads, no analytics, no tracking.">
+<meta name="description" content="Stackville privacy policy: play without an account, or sign in with Google for leaderboards, friends and a cloud save. No ads, no tracking.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,17 +15,17 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 20 December 2026</p>
+    <p class="updated">Last updated: 24 December 2026</p>
 
     <h2>Who we are</h2>
     <p>Stackville is developed by David Ardeljan, who decides how the data described here is used.</p>
     <p>Privacy contact: <a href="mailto:devbyted@protonmail.com">devbyted@protonmail.com</a></p>
     <div class="lede">
     <ul>
-      <li>You can play Stackville without an account. Then your progress stays on your device and nothing about you is sent anywhere.</li>
+      <li>You can play Stackville without an account. Then your progress stays on your device and nothing about you is sent to us. Google Play Games, part of Android, may still receive your achievements (see below).</li>
       <li>Signing in with Google is optional. It adds leaderboards, friends, visits to other towns and a cloud save. To provide them we store your account and your game data on our server.</li>
       <li>Other players can see your public profile: your mayor and town names, your town, the flag you choose, your scores, stats and achievements. They never see your email address or your Google name or picture.</li>
-      <li>Stackville has no ads, no analytics and no tracking. We do not sell your data or use it to profile you or to train AI.</li>
+      <li>Stackville has no ads and no tracking, and we run no analytics. We do not sell your data or use it to profile you or to train AI.</li>
       <li>You can delete your account at any time, in the app or from our website.</li>
     </ul>
     </div>
@@ -37,7 +37,15 @@
       <li>your records, lifetime statistics and unlocked achievements;</li>
       <li>your settings (music and sound levels, haptics, reduced motion, theme).</li>
     </ul>
-    <p>Without an account none of this leaves your device, except through Android's own backup (see <strong>Android backup</strong> below), which we never see.</p>
+    <p>Without an account we receive none of this. It leaves your device only through two parts of Android: Google Play Games, which receives your achievements, and Android's own backup, which we never see (see <strong>Google Play Games</strong> and <strong>Android backup</strong> below). Google's notification service also gives the app an identifier when it first starts (see <strong>Push notifications</strong>).</p>
+    <h2 id="play-games">Google Play Games</h2>
+    <p>If your device has a Google Play Games profile, Google signs you in to it when Stackville starts. This is separate from <strong>Continue with Google</strong> and happens with or without a Stackville account.</p>
+    <ul>
+      <li>The game tells Google which achievements you have earned, so they appear in your Play Games profile and give you experience points there. Who can see them is up to your Play Games settings.</li>
+      <li>Google's Play Games software also collects diagnostics and usage data on its own, to keep that software stable and improve it. This may happen even without a Play Games profile, and the game cannot turn it off.</li>
+      <li>We do not store your Play Games profile or connect it to your Stackville account.</li>
+    </ul>
+    <p>Google handles this data under its own privacy policy. You can change who sees your profile, or delete your Play Games data for Stackville, in the Play Games settings of your Google account. Without a Play Games profile, the game works the same and no achievements are sent.</p>
     <h2>Signing in with Google</h2>
     <p>When you choose <strong>Continue with Google</strong>, Google confirms who you are and we store the following.</p>
     <p><strong>Your account.</strong> Your email address and a Google account identifier, plus the name and profile picture link that Google includes when you sign in. We keep them to recognise your account. The game does not show them to anyone or use them for anything else.</p>
@@ -54,9 +62,21 @@
     <p><strong>Your best runs.</strong> For each best score: the mode, score, floors, duration, the game's starting seed and the timing of your taps. We use them to check that the score was really played. Runs that are no longer behind a best score are deleted.</p>
     <p><strong>Friends and reports.</strong> The players you follow. Players you follow can see that you follow them. If you report a player, we store who reported whom, the reason you picked and when.</p>
     <p><strong>Technical data.</strong> Our hosting provider records requests to our server, including your IP address, the time and the type of device or browser. These logs are used only to keep the service secure and running, and are deleted automatically within days.</p>
+    <h2 id="notifications">Push notifications</h2>
+    <p>If you are signed in and allow notifications, the Android app can tell you when someone starts following you, or when a player you follow passes you on a weekly tower leaderboard or overtakes your town in population. On Mondays you can also see how you placed among friends the week before. Each kind has its own switch under <strong>Settings → Notifications</strong> in the game, and Android's settings can silence each one too.</p>
+    <p>To send them we store, for each phone you use:</p>
+    <ul>
+      <li>the push token Firebase Cloud Messaging gives the app, a random identifier for this app on this phone;</li>
+      <li>whether the phone runs Android or iOS, and its time zone, so nothing arrives at night and Monday's results arrive in the morning;</li>
+      <li>which of the four kinds you have switched on;</li>
+      <li>a short record of the notifications waiting or sent (whom it is for, which kind, the players it is about, and when), deleted about a week after sending.</li>
+    </ul>
+    <p><strong>Google</strong> (Firebase Cloud Messaging) delivers the messages to your phone. It receives the token and the notification text, which can include another player's mayor or town name, tower height or town population. We do not use Firebase Analytics.</p>
+    <p>Firebase creates the token when the app first starts, even if you are not signed in. In that case only Google has it: we store it only once you are signed in and allow notifications.</p>
+    <p>When you sign out, switch accounts or delete your account, the token is removed from our server. Tokens Google reports as no longer valid are deleted automatically.</p>
     <h2>How we use it</h2>
     <ul>
-      <li>to run the features you signed in for: leaderboards, friends, visits, your public profile and your cloud save;</li>
+      <li>to run the features you signed in for: leaderboards, friends, visits, your public profile, your cloud save and, if you allow them, push notifications;</li>
       <li>to keep the game fair: checking scores and limiting how often scores and saves can be sent;</li>
       <li>to keep it friendly: names are checked against a list of banned words, reports are reviewed by hand, and players who break the <a href="terms.html">Terms of Use</a> can have their names or towns hidden or be removed from leaderboards.</li>
     </ul>
@@ -65,14 +85,14 @@
     <h2>Who else handles it</h2>
     <ul>
       <li><strong>Supabase</strong> runs our database, sign-in and server functions on our behalf, on servers in the European Union (Frankfurt, Germany). It may use its own service providers to do so.</li>
-      <li><strong>Google</strong> handles the sign-in itself. Google's privacy policy covers your Google account.</li>
+      <li><strong>Google</strong> handles the sign-in itself, runs Google Play Games (see <strong>Google Play Games</strong>) and delivers push notifications, if you allow them (see <strong>Push notifications</strong>). Google's privacy policy covers your Google account.</li>
     </ul>
     <p>We share your data with no one else, unless the law requires it.</p>
     <h2>How long we keep it</h2>
-    <p>As long as your account exists. When you delete your account, everything listed under <strong>Signing in with Google</strong> is removed from our database at once. Copies in our provider's routine backups and logs expire within 30 days.</p>
+    <p>As long as your account exists. When you delete your account, everything listed under <strong>Signing in with Google</strong> and <strong>Push notifications</strong> is removed from our database at once. Copies in our provider's routine backups and logs expire within 30 days.</p>
     <h2 id="delete">Deleting your account</h2>
     <ul>
-      <li>In the app: <strong>Settings → My account → Delete account</strong>. This removes your account and all its data from our server immediately.</li>
+      <li>In the app: <strong>Profile → Account → Delete account</strong> (in version 1.0: <strong>Settings → My account → Delete account</strong>). This removes your account and all its data from our server immediately.</li>
       <li>Without the app: follow the steps at <a href="delete-account.html">https://munroo.github.io/stackville-legal/delete-account.html</a>.</li>
     </ul>
     <p>Deleting your account keeps the save on your device. To remove that too, use <strong>Reset city</strong> in Settings, clear the app's storage in Android Settings, or uninstall the app.</p>
@@ -93,8 +113,8 @@
     <h2>Permissions</h2>
     <p>The Android app requests:</p>
     <ul>
-      <li><code>INTERNET</code>, for signing in, leaderboards, friends, visits and the cloud save;</li>
-      <li>notifications (<code>POST_NOTIFICATIONS</code>, plus <code>RECEIVE_BOOT_COMPLETED</code> and <code>WAKE_LOCK</code> to keep the schedule after a restart), for the daily reminder. It is scheduled on your device and nothing is sent to us. Android asks before showing any, and you can turn it off under <strong>Settings → Daily reminder</strong> in the game or in Android's settings.</li>
+      <li><code>INTERNET</code>, for signing in, leaderboards, friends, visits, the cloud save, notifications and Google Play Games;</li>
+      <li>notifications (<code>POST_NOTIFICATIONS</code>, plus <code>RECEIVE_BOOT_COMPLETED</code> and <code>WAKE_LOCK</code> to keep the schedule after a restart), for the daily reminder and for news about friends. The daily reminder is scheduled on your device and nothing is sent to us. News about friends comes from our server, only when you are signed in (see <strong>Push notifications</strong> above). Android asks before showing any, and you can turn each kind off under <strong>Settings → Notifications</strong> in the game or in Android's settings.</li>
     </ul>
     <p>Stackville does not use your advertising ID, location, contacts, camera or microphone.</p>
     <h2>Children</h2>
